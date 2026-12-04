@@ -2,7 +2,7 @@
 
 Welcome to my personal portfolio repository! This portfolio showcases my technical skills, academic background, projects, and journey as a Computer Science Engineering student.
 
-🌐 **Live Portfolio:** https://github.com/Archanaasharma/MyPortfolio.git
+🌐 **Live Portfolio:** https://archanaasharma.github.io/MyPortfolio/
 
 ## 🚀 About Me
 
@@ -62,7 +62,7 @@ I am continuously improving my technical skills and exploring opportunities wher
 
 - **GitHub:** https://github.com/Archanaasharma
 - **LinkedIn:** https://www.linkedin.com/in/archana-sharma-1385042a5/
-- **Portfolio:** https://github.com/Archanaasharma/MyPortfolio.git
+- **Portfolio:** https://archanaasharma.github.io/MyPortfolio/
 
 ## 💻 Technologies Used to Build This Portfolio
 
